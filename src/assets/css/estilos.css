@@ -779,6 +779,57 @@ label.obligatorio::after {
   }
 }
 
+/* ---------- 9b. Mejoras táctiles (tablet y móvil) ---------- */
+@media (max-width: 1024px) {
+  /* Áreas de toque cómodas (>= 44px) para botones y enlaces del menú */
+  .btn {
+    min-height: 44px;
+  }
+
+  .nav__enlace {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
+
+/* ---------- 9c. Pantallas pequeñas (móviles ≤ 480px) ---------- */
+@media (max-width: 480px) {
+  .portada {
+    padding-top: 2.2rem;
+  }
+
+  .portada__bajada {
+    font-size: 1rem;
+  }
+
+  .portada__acciones {
+    flex-direction: column;
+  }
+
+  .portada__acciones .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .resumen {
+    gap: .65rem;
+  }
+
+  .stat {
+    padding: 1.1rem 1.15rem;
+  }
+
+  .stat__num {
+    font-size: 2rem;
+  }
+
+  .leyenda {
+    gap: .4rem .6rem;
+    font-size: .78rem;
+  }
+}
+
 /* ---------- 10. Preferencias de movimiento reducido ---------- */
 @media (prefers-reduced-motion: reduce) {
   html {
