@@ -1,52 +1,54 @@
 # Sistema de Control de Rescate y Adopción Animal
 
-Diseño de la arquitectura lógica de un sistema para la gestión de casos en un refugio animal.
-Trabajo de la **Unidad 1 — Desarrollo de software: Introducción y Paradigmas de diseño**
-(Desarrollo de Sistemas Informáticos — UTM, Periodo Septiembre 2026 / Enero 2027).
+Prototipo web del sistema de gestión de casos de un refugio animal, desarrollado con
+**HTML5 semántico y CSS**.
+Trabajo de la **Unidad 2** (Desarrollo de Sistemas Informáticos — UTM,
+Periodo Septiembre 2026 / Enero 2027).
 
-## Alcance
+## Páginas
 
-El sistema permite:
-
-- Reportar el ingreso de animales rescatados (perros, gatos, fauna silvestre).
-- Asignar un voluntario o veterinario responsable a cada caso.
-- Gestionar el ciclo de vida del caso: `RESCATADO → EN_TRATAMIENTO → ADOPCION` (con `EN_TRATAMIENTO` reversible y cierre por `EGRESO`).
-- Notificar automáticamente a los voluntarios disponibles cuando se registra un nuevo rescate.
-
-## Actores
-
-| Actor | Responsabilidad |
+| Archivo | Descripción |
 |---|---|
-| Ciudadano / Reportante | Registra el reporte de un animal en riesgo |
-| Voluntario / Veterinario | Atiende el caso, actualiza el estado clínico |
-| Administrador del Refugio | Asigna responsables, audita y consulta indicadores |
+| `src/index.html` | Dashboard principal: bienvenida y resumen del refugio |
+| `src/reportar.html` | Formulario de ingreso de un nuevo animal rescatado |
+| `src/rescates.html` | Listado organizado de los casos registrados (tabla) |
+
+Las tres páginas están interconectadas mediante una barra de navegación común (`<nav>`).
 
 ## Estructura del repositorio
 
 ```
-docs/        Documentación de análisis, arquitectura y patrones
-diagrams/    Diagramas de casos de uso, clases y secuencia
-src/         Código de referencia de los patrones implementados
+src/
+├── index.html
+├── reportar.html
+├── rescates.html
+└── assets/
+    ├── css/
+    │   └── estilos.css
+    └── img/
+        ├── logo.svg
+        ├── perro.svg
+        ├── gato.svg
+        └── fauna.svg
 ```
+
+## Cómo abrir
+
+Abrir `src/index.html` en cualquier navegador. No requiere servidor ni dependencias.
+
+## Criterios cubiertos
+
+- Estructura con etiquetas semánticas (`header`, `nav`, `main`, `section`, `article`, `footer`).
+- Formulario de registro con campo de texto, lista desplegable (`select`), botones de opción
+  (`radio`) y área de texto (`textarea`).
+- Listado de casos en tabla (`table`) con insignias de urgencia y estado.
+- Hoja de estilos externa organizada en `src/assets/css/`.
+- Validado en el Markup Validation Service de la W3C sin errores.
 
 ## Flujo de trabajo (Gitflow)
 
 | Rama | Propósito |
 |---|---|
-| `master` | Versiones estables y entregables |
+| `master` | Versión estable / entregable |
 | `develop` | Integración continua de los avances |
-| `feature/*` | Desarrollo de cada requerimiento |
-| `release/*` | Preparación de una entrega |
-| `hotfix/*` | Correcciones urgentes sobre `master` |
-
-Cada `feature/*` se integra a `develop` mediante `merge --no-ff` para conservar la
-trazabilidad del avance en el historial.
-
-## Patrones de diseño aplicados
-
-| Patrón | Categoría | Problema que resuelve |
-|---|---|---|
-| Singleton | Creacional | Instancia única del motor de gestión de casos y del acceso a datos |
-| Factory Method | Creacional | Creación polimórfica de expedientes según la especie del animal |
-| Observer | Comportamiento | Notificación automática a voluntarios al ingresar un rescate |
-| MVC | Estructural | Separación entre modelo de negocio, vista y controlador |
+| `feature/*` | Desarrollo de cada requerimiento (merge `--no-ff` a `develop`) |
