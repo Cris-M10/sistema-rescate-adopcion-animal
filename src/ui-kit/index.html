@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Design System (UI Kit) del Sistema de Control de Rescate y Adopción — Refugio Patitas.">
+  <meta name="author" content="Cristopher Montoya">
+  <title>Design System · Refugio Patitas — UI Kit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a href="#contenido" class="btn btn--secondary btn--sm" style="position:absolute;left:-9999px;top:8px;">Saltar al contenido</a>
+
+  <!-- Encabezado común del catálogo -->
+  <header class="ds-masthead">
+    <div class="container">
+      <span class="ds-brand">
+        <span class="ds-brand__dot" aria-hidden="true">RP</span>
+        Refugio Patitas
+      </span>
+      <nav class="ds-nav" aria-label="Secciones del design system">
+        <a href="#colores">Colores</a>
+        <a href="#tipografia">Tipografía</a>
+        <a href="#botones">Botones</a>
+        <a href="#formularios">Formularios</a>
+        <a href="#tarjetas">Tarjetas</a>
+        <a href="#badges">Badges</a>
+        <a href="#alertas">Alertas</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- Portada del catálogo -->
+    <section class="ds-hero">
+      <div class="container">
+        <span class="ds-hero__tag">Design System · UI Kit</span>
+        <h1>Librería de componentes del sistema de rescates</h1>
+        <p>
+          Piezas visuales reutilizables construidas con CSS3 puro: variables, modelo de
+          cajas, selectores avanzados y estados de interacción. Sirven como base gráfica
+          para todas las páginas del proyecto.
+        </p>
+      </div>
+    </section>
+
+    <!-- 1. Colores -->
+    <section class="ds-section" id="colores">
+      <div class="container">
+        <div class="ds-section__head">
+          <h2>1. Colores</h2>
+          <p>Paleta corporativa definida como variables CSS en <code>:root</code>.</p>
+        </div>
+        <div class="ds-demo">
+          <div class="grid-3">
+            <div class="swatch">
+              <div class="swatch__chip" style="background: var(--color-primary);"></div>
+              <p class="swatch__name"><b>--color-primary</b> · #cdf564</p>
+            </div>
+            <div class="swatch">
+              <div class="swatch__chip" style="background: var(--color-secondary);"></div>
+              <p class="swatch__name"><b>--color-secondary</b> · #5b8def</p>
+            </div>
+            <div class="swatch">
+              <div class="swatch__chip" style="background: var(--color-success);"></div>
+              <p class="swatch__name"><b>--color-success</b> · #4ade80</p>
+            </div>
+            <div class="swatch">
+              <div class="swatch__chip" style="background: var(--color-warning);"></div>
+              <p class="swatch__name"><b>--color-warning</b> · #fbbf24</p>
+            </div>
+            <div class="swatch">
+              <div class="swatch__chip" style="background: var(--color-danger);"></div>
+              <p class="swatch__name"><b>--color-danger</b> · #f87171</p>
+            </div>
+            <div class="swatch">
+              <div class="swatch__chip" style="background: var(--color-surface-2); border-color: var(--color-border);"></div>
+              <p class="swatch__name"><b>--color-surface-2</b> · #1b1f27</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Tipografía -->
+    <section class="ds-section" id="tipografia">
+      <div class="container">
+        <div class="ds-section__head">
+          <h2>2. Tipografía</h2>
+          <p>Escala tipográfica definida con variables (<code>--fs-*</code>).</p>
+        </div>
+        <div class="ds-demo type-scale">
+          <h1 style="font-size: var(--fs-2xl);">Título H1 · {2.5rem}</h1>
+          <h2 style="font-size: var(--fs-xl);">Título H2 · 1.75rem</h2>
+          <h3 style="font-size: var(--fs-lg);">Título H3 · 1.25rem</h3>
+          <p style="font-size: var(--fs-md); margin: 0;">Cuerpo de texto · 1rem — párrafo de ejemplo con el color de texto principal.</p>
+          <p style="font-size: var(--fs-sm); margin: 0;">Texto secundario · 0.875rem — usado en ayudas y descripciones.</p>
+          <p style="font-size: var(--fs-xs); margin: 0; color: var(--color-text-muted);">Texto pequeño · 0.75rem — etiquetas y metadatos.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Botones -->
+    <section class="ds-section" id="botones">
+      <div class="container">
+        <div class="ds-section__head">
+          <h2>3. Botones</h2>
+          <p>Variantes primaria, secundaria y de peligro, con estados <code>:hover</code>, <code>:focus</code>, <code>:active</code> y deshabilitado.</p>
+        </div>
+        <div class="ds-demo">
+          <div class="cluster">
+            <button class="btn btn--primary" type="button">Guardar caso</button>
+            <button class="btn btn--secondary" type="button">Cancelar</button>
+            <button class="btn btn--danger" type="button">Eliminar</button>
+            <button class="btn btn--primary" type="button" disabled>Deshabilitado</button>
+            <button class="btn btn--primary btn--sm" type="button">Compacto</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Formularios -->
+    <section class="ds-section" id="formularios">
+      <div class="container">
+        <div class="ds-section__head">
+          <h2>4. Formularios</h2>
+          <p>Campos de texto, correo, lista desplegable y área de texto con borde, padding y sombreado al enfocar.</p>
+        </div>
+        <div class="ds-demo">
+          <form action="#" method="post" style="max-width: 640px;">
+            <div class="field">
+              <label class="field__label" for="ds-nombre">Nombre del reportante</label>
+              <input class="input" id="ds-nombre" name="nombre" type="text" placeholder="Ej.: Cristopher Montoya">
+              <span class="field__hint">Se mostrará en el expediente del caso.</span>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="ds-email">Correo electrónico</label>
+              <input class="input" id="ds-email" name="email" type="email" placeholder="correo@ejemplo.com">
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="ds-categoria">Categoría del animal</label>
+              <select class="select" id="ds-categoria" name="categoria">
+                <option value="">Seleccione una categoría…</option>
+                <option value="perro">Perros</option>
+                <option value="gato">Gatos</option>
+                <option value="fauna">Fauna Silvestre</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="ds-descripcion">Descripción del hallazgo</label>
+              <textarea class="textarea" id="ds-descripcion" name="descripcion" placeholder="Estado en que se encontró al animal…"></textarea>
+            </div>
+
+            <div class="field">
+              <label class="check">
+                <input type="checkbox" name="evidencia">
+                Adjuntar evidencia fotográfica
+              </label>
+            </div>
+
+            <div class="cluster">
+              <button class="btn btn--primary" type="submit">Registrar caso</button>
+              <button class="btn btn--secondary" type="reset">Limpiar</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Tarjetas -->
+    <section class="ds-section" id="tarjetas">
+      <div class="container">
+        <div class="ds-section__head">
+          <h2>5. Tarjetas</h2>
+          <p>Contenedor con sombra y bordes redondeados para mostrar la información del animal.</p>
+        </div>
+        <div class="ds-demo">
+          <div class="grid-3">
+            <article class="card">
+              <div class="card__media" aria-hidden="true">🐕</div>
+              <div class="card__body">
+                <h3 class="card__title">Luna</h3>
+                <p class="card__text">Perro adulto rescatado en el mercado central. En tratamiento.</p>
+                <div class="card__footer">
+                  <span class="badge badge--alta">Alta</span>
+                  <button class="btn btn--secondary btn--sm" type="button">Ver caso</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__media" aria-hidden="true">🐈</div>
+              <div class="card__body">
+                <h3 class="card__title">Bigotes</h3>
+                <p class="card__text">Gato cachorro encontrado en la vía perimetral. En adopción.</p>
+                <div class="card__footer">
+                  <span class="badge badge--media">Media</span>
+                  <button class="btn btn--secondary btn--sm" type="button">Ver caso</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__media" aria-hidden="true">🦉</div>
+              <div class="card__body">
+                <h3 class="card__title">Lechuza</h3>
+                <p class="card__text">Fauna silvestre con ala fracturada. Liberación programada.</p>
+                <div class="card__footer">
+                  <span class="badge badge--baja">Baja</span>
+                  <button class="btn btn--secondary btn--sm" type="button">Ver caso</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Badges -->
+    <section class="ds-section" id="badges">
+      <div class="container">
+        <div class="ds-section__head">
+          <h2>6. Badges</h2>
+          <p>Etiquetas de color para urgencia médica y estado del caso.</p>
+        </div>
+        <div class="ds-demo stack">
+          <div class="cluster">
+            <span class="badge badge--alta">Urgencia alta</span>
+            <span class="badge badge--media">Urgencia media</span>
+            <span class="badge badge--baja">Urgencia baja</span>
+          </div>
+          <div class="cluster">
+            <span class="badge badge--tratamiento">En tratamiento</span>
+            <span class="badge badge--adopcion">En adopción</span>
+            <span class="badge badge--adoptado">Adoptado</span>
+            <span class="badge badge--liberado">Liberado</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Alertas -->
+    <section class="ds-section" id="alertas">
+      <div class="container">
+        <div class="ds-section__head">
+          <h2>7. Alertas</h2>
+          <p>Mensajes de bloque para éxito, advertencia, peligro e información.</p>
+        </div>
+        <div class="ds-demo stack">
+          <div class="alert alert--success" role="status">
+            <div>
+              <p class="alert__title">Caso registrado</p>
+              El expediente se guardó correctamente.
+            </div>
+          </div>
+          <div class="alert alert--warning" role="status">
+            <div>
+              <p class="alert__title">Atención requerida</p>
+              El caso lleva más de 24 horas sin responsable asignado.
+            </div>
+          </div>
+          <div class="alert alert--danger" role="alert">
+            <div>
+              <p class="alert__title">Error</p>
+              No se pudo guardar el caso. Verifique los campos obligatorios.
+            </div>
+          </div>
+          <div class="alert alert--info" role="status">
+            <div>
+              <p class="alert__title">Información</p>
+              Este componente se reutiliza en todas las páginas del sistema.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="ds-footer">
+    <div class="container">
+      <p style="margin:0 0 var(--space-2);">
+        Refugio Patitas · Design System v1.0 — Cristopher Montoya, DSI Unidad 2.
+      </p>
+      <p style="margin:0;">
+        Repositorio: <a href="https://github.com/Cris-M10/sistema-rescate-adopcion-animal">github.com/Cris-M10/sistema-rescate-adopcion-animal</a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
